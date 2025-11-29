@@ -1,6 +1,8 @@
 Welcome to the admin-portal-api-middleware wiki!
 
-Big explanation page here
+
+
+* [AdminPortal Database Data Modeling](url)  This will be copied over to the Data Layer repo
 
 * [**Service Layer**](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Service-Layer-Architecture) (AuthService, UserService)
 * [**Controller Layer**](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Controller-Layer-Architecture) (REST endpoints)
