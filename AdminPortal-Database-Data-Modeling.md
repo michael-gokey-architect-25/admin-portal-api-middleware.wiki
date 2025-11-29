@@ -4,7 +4,7 @@
 
 
 
-# AdminPortal Database Data Modeling Exercise
+# AdminPortal Database Data Modeling
 
 ## Phase 1: Understanding Requirements
 
