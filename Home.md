@@ -6,10 +6,7 @@ Welcome to the admin-portal-api-middleware wiki!
 * [**Controller Layer**](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Controller-Layer-Architecture) (REST endpoints)
 * [**Repository Layer**](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Repository-Layer)  (Spring Data JPA)
 * [Exception Handling](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Exception-Handling) (Global error handler)
-* Unit & [Integration Tests](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Integration-Tests)
-
-[Unit](url)
-
+* [Unit](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Unit-Tests "Unit Tests") & [Integration Tests](https://github.com/michael-gokey-architect-25/admin-portal-api-middleware/wiki/Integration-Tests "Integration Tests")
 * Docker & Deployment
 
 more to come
