@@ -342,4 +342,21 @@ open target/site/jacoco/index.html
 - ✅ Bulk operations
 - ✅ Authorization checks
 
+### **UserRepository:**
+- ✅ All derived query methods (findBy*)
+- ✅ Custom search queries (case-insensitive)
+- ✅ Pagination and sorting
+- ✅ Existence checks
+- ✅ CRUD operations
+- ✅ Database constraints
+
+### **RefreshTokenRepository:**
+- ✅ Token lifecycle management
+- ✅ Expiration handling
+- ✅ Revocation tracking
+- ✅ User-token relationships
+- ✅ Bulk operations (delete expired, revoke all)
+- ✅ Foreign key cascade delete
+- ✅ Multi-device session support
+
 ---
